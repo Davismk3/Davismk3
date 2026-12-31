@@ -4,6 +4,9 @@ I build simulations from first principles, in C++ and Python.
 - [SuspensionNet](https://arxiv.org/abs/2612.08616): physics-informed neural networks for suspension flows, validated against OpenFOAM (second author)
 - [Plate-Local River Generation](https://arxiv.org/abs/2610.00301): deterministic rivers for infinite procedural worlds (sole author, [code](https://github.com/Davismk3/plate-local-river-generation))
 
+### Used in the field
+- [Gadsden County EMS address lookup](https://github.com/Davismk3/gadsden-address-app): a web app I built as an EMT to reduce response times by matching misheard street names to real roads. My partners and I used it on real EMS calls, and on one I found the correct address before an experienced paramedic coworker. It was retired after the county updated its own software to fix the problem.
+
 ### Simulation and CFD
 - [FDM-solvers-navier-stokes](https://github.com/Davismk3/FDM-solvers-navier-stokes): 2D flow and heat transfer, checked against Couette and Poiseuille flow
 - [FDM-solvers-wave-and-schrodinger](https://github.com/Davismk3/FDM-solvers-wave-and-schrodinger): classical and quantum wave equations
