@@ -1,7 +1,25 @@
 I build simulations from first principles, in C++ and Python.
 
-- **Research:** physics-informed neural networks for suspension flows, validated against OpenFOAM ([SuspensionNet](https://arxiv.org/abs/2612.08616), second author)
-- **Algorithms:** deterministic river generation for infinite worlds ([paper](https://arxiv.org/abs/2610.00301), sole author)
-- **CFD:** [2D Navier-Stokes and heat transfer solvers](https://github.com/Davismk3/FDM-solvers-navier-stokes), checked against Couette and Poiseuille flow
+### Papers
+- [SuspensionNet](https://arxiv.org/abs/2612.08616): physics-informed neural networks for suspension flows, validated against OpenFOAM (second author)
+- [Plate-Local River Generation](https://arxiv.org/abs/2610.00301): deterministic rivers for infinite procedural worlds (sole author, [code](https://github.com/Davismk3/plate-local-river-generation))
 
-My Liu Lab projects (physics-informed neural networks for the suspension balance model, and CPR blood-flow modeling) are in private repositories for now.
+### Simulation and CFD
+- [FDM-solvers-navier-stokes](https://github.com/Davismk3/FDM-solvers-navier-stokes): 2D flow and heat transfer, checked against Couette and Poiseuille flow
+- [FDM-solvers-wave-and-schrodinger](https://github.com/Davismk3/FDM-solvers-wave-and-schrodinger): classical and quantum wave equations
+
+### Machine learning
+- [PINNs-loss-weight-handling](https://github.com/Davismk3/PINNs-loss-weight-handling): adaptive loss weighting
+- [PINN-solvers-navier-stokes](https://github.com/Davismk3/PINN-solvers-navier-stokes) and [PINNs-PDEs-ODEs](https://github.com/Davismk3/PINNs-PDEs-ODEs): PyTorch solvers
+- [micrograd-CPP](https://github.com/Davismk3/micrograd-CPP): autograd in C++
+
+### C++ and graphics
+- [voxelverse](https://github.com/Davismk3/voxelverse): voxel game and engine
+- [light-game-framework](https://github.com/Davismk3/light-game-framework): C++/OpenGL framework
+
+### Math and physics ([math-projects](https://github.com/Davismk3/math-projects))
+- [Pluto's interior structure](https://github.com/Davismk3/math-projects/blob/main/pluto_poster.pdf) (poster)
+- [Type Ia supernova flames](https://github.com/Davismk3/math-projects/blob/main/supernova_poster.pdf) (poster, with Tomasz Plewa)
+- [Mathpedia](https://github.com/Davismk3/math-projects/blob/main/mathpedia.pdf): 29-page reference on PDEs, vectors and tensors
+
+My Liu Lab code (suspension balance PINNs and CPR blood-flow modeling) is private for now.
